@@ -1,0 +1,186 @@
+[
+  {
+    "nome": "Padaria e Confeitaria da Oma",
+    "categoria": "Padaria",
+    "telefone": "+554733780942",
+    "whatsapp": "",
+    "endereco": "Rua Campinas, 615, Patrimonio, Massaranduba - SC",
+    "horario": "Segunda a sexta, 06:30 as 20:00; sabado, 06:30 as 18:00; domingo, 07:00 as 11:00 e 14:00 as 18:00"
+  },
+  {
+    "nome": "Panificadora Bauer",
+    "categoria": "Padaria",
+    "telefone": "+554733791699",
+    "whatsapp": "",
+    "endereco": "Rua 11 de Novembro, 4838, Centro, Massaranduba - SC",
+    "horario": "Segunda a sexta, 06:30 as 19:30; sabado, 06:30 as 17:00; domingo, 07:00 as 12:00"
+  },
+  {
+    "nome": "Padaria, Confeitaria e Restaurante Bublitz",
+    "categoria": "Padaria",
+    "telefone": "+554733791556",
+    "whatsapp": "",
+    "endereco": "Rua 11 de Novembro, 367, Centro, Massaranduba - SC",
+    "horario": "Segunda a sabado, 07:00 as 19:00"
+  },
+  {
+    "nome": "Farmacia Santo Antonio",
+    "categoria": "Farmacia",
+    "telefone": "+554733791951",
+    "whatsapp": "",
+    "endereco": "Rua 11 de Novembro, 2306, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Restaurante e Lanchonete do Vanto",
+    "categoria": "Restaurante",
+    "telefone": "+554733790144",
+    "whatsapp": "",
+    "endereco": "Rua 25 de Julho, 1055, Centro, Massaranduba - SC",
+    "horario": "Segunda a sabado, 10:30 as 14:00; exceto feriados"
+  },
+  {
+    "nome": "Pesque Pague Restaurante Dori",
+    "categoria": "Restaurante",
+    "telefone": "+554733791848",
+    "whatsapp": "",
+    "endereco": "Rua Padre Silvio Micheluzzi, 731, Guarani Mirim, Massaranduba - SC",
+    "horario": "Quarta a sexta, 10:00 as 22:00; sabado, 09:00 as 22:00; domingo, 09:00 as 17:00"
+  },
+  {
+    "nome": "Comercio de Material de Construcao Micar",
+    "categoria": "Material de Construcao",
+    "telefone": "+554733791060",
+    "whatsapp": "",
+    "endereco": "Rua 11 de Novembro, 3567, Centro, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Meyer Comercio e Servicos",
+    "categoria": "Ferramentas",
+    "telefone": "+554733795120",
+    "whatsapp": "",
+    "endereco": "Rua Helga Guesser, 247, Centro, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Fisioclinica Reabilitacao Massaranduba",
+    "categoria": "Clinica",
+    "telefone": "+554733791208",
+    "whatsapp": "",
+    "endereco": "Rua 11 de Novembro, 4745, Centro, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Mercado Ideal",
+    "categoria": "Mercado",
+    "telefone": "+554733794943",
+    "whatsapp": "",
+    "endereco": "Rua, s/n, Ribeirao da Lagoa, Massaranduba - SC",
+    "horario": "Segunda a sexta, 09:00 as 18:00"
+  },
+  {
+    "nome": "Aloha Sushi E Burger",
+    "categoria": "Lanchonete",
+    "telefone": "+5547996534163",
+    "whatsapp": "+5547996534163",
+    "endereco": "Rua 11 de Novembro, 2558, Massaranduba - SC",
+    "horario": "Quarta a domingo, 18:00 as 22:00"
+  },
+  {
+    "nome": "Trio Delicia",
+    "categoria": "Lanchonete",
+    "telefone": "+554733791179",
+    "whatsapp": "",
+    "endereco": "Centro, Massaranduba - SC",
+    "horario": "Todos os dias, 05:00 as 18:00"
+  },
+  {
+    "nome": "Agro-Massaranduba",
+    "categoria": "Quitanda",
+    "telefone": "",
+    "whatsapp": "",
+    "endereco": "Estrada Sete de Janeiro, s/n, Sete de Janeiro, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Farmacia e Drogaria Essencialfarma",
+    "categoria": "Farmacia",
+    "telefone": "",
+    "whatsapp": "",
+    "endereco": "Rua 11 de Novembro, 3511, Centro, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Logus Auto Eletrica e Pecas",
+    "categoria": "Mecanico",
+    "telefone": "",
+    "whatsapp": "",
+    "endereco": "Rua Campinas, 320, Campinha, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Supermercado MH",
+    "categoria": "Mercado",
+    "telefone": "",
+    "whatsapp": "",
+    "endereco": "Rua 7 de Setembro, 981, Centro, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Mercado MG",
+    "categoria": "Mercado",
+    "telefone": "",
+    "whatsapp": "",
+    "endereco": "Rua Ribeirao da Lagoa, s/n, Ribeirao da Lagoa, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Padaria e Mercearia Winter",
+    "categoria": "Mercado",
+    "telefone": "",
+    "whatsapp": "",
+    "endereco": "Rua Primeiro Braco do Norte, s/n, Braco do Norte, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Valmir Lazzaris",
+    "categoria": "Mercado",
+    "telefone": "",
+    "whatsapp": "",
+    "endereco": "Rua Geral Braco Seco, 66, Area Rural, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Loja Central",
+    "categoria": "Roupas",
+    "telefone": "",
+    "whatsapp": "",
+    "endereco": "Rua 11 de Novembro, 2590, Centro, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Massaranduba Piscinas",
+    "categoria": "Piscinas",
+    "telefone": "",
+    "whatsapp": "",
+    "endereco": "Rua 11 de Novembro, 3193, Sala 02, Centro, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Mecanica Ronchi",
+    "categoria": "Serralheria",
+    "telefone": "",
+    "whatsapp": "",
+    "endereco": "Rua 11 de Novembro, 302, Sala 01 B, Centro, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  },
+  {
+    "nome": "Multsoy Industria e Comercio de Alimentos",
+    "categoria": "Industria Alimenticia",
+    "telefone": "",
+    "whatsapp": "",
+    "endereco": "Rodovia SC 108, 9911, Industrial Zeferino Kuklinski, Massaranduba - SC",
+    "horario": "Consulte o estabelecimento"
+  }
+]

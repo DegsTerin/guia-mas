@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guia Mas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="conteudo topo-conteudo">
+      <div class="barra-topo">
+        <p class="etiqueta" data-i18n="eyebrow">Guia Mas</p>
+        <button id="alternarIdioma" class="botao-idioma" type="button" aria-label="Mudar idioma para ingles">
+          EN
+        </button>
+      </div>
+      <h1 data-i18n="title">Encontre servicos e lojas perto de voce</h1>
+      <p class="subtitulo" data-i18n="subtitle">Busque por nome ou categoria e fale direto com o atendimento.</p>
+    </div>
+  </header>
+
+  <main class="conteudo principal">
+    <section class="busca-area" aria-label="Busca de empresas">
+      <label for="busca" class="label-busca" data-i18n="searchLabel">O que voce procura?</label>
+      <div class="campo-busca">
+        <span aria-hidden="true" data-i18n="searchPrefix">Buscar</span>
+        <input
+          id="busca"
+          type="search"
+          placeholder="Ex: farmacia, mecanico, restaurante..."
+          autocomplete="off"
+        >
+      </div>
+    </section>
+
+    <section class="categorias-area" aria-label="Categorias">
+      <div id="categorias" class="categorias"></div>
+    </section>
+
+    <section class="resultado-topo" aria-live="polite">
+      <h2 id="contador">Carregando empresas...</h2>
+      <button id="limparFiltros" class="botao-secundario" type="button" data-i18n="clearFilters">Limpar filtros</button>
+    </section>
+
+    <section id="listaEmpresas" class="lista-empresas" aria-label="Lista de empresas"></section>
+
+    <section id="semResultados" class="sem-resultados" hidden>
+      <h2 data-i18n="emptyTitle">Nenhuma empresa encontrada</h2>
+      <p data-i18n="emptyText">Tente buscar por outro nome, categoria ou limpe os filtros.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
