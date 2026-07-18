@@ -1,6 +1,13 @@
 # Guia Mas
 
+[![Quality](https://github.com/DegsTerin/guia-mas/actions/workflows/quality.yml/badge.svg)](https://github.com/DegsTerin/guia-mas/actions/workflows/quality.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 Guia Mas is a simple, static and bilingual local business directory for helping people find nearby services and shops quickly. It is built with plain HTML, CSS and JavaScript, with no backend and no heavy framework, so it is fast to load and easy to publish on GitHub Pages.
+
+**Live site:** [https://degsterin.github.io/guia-mas/](https://degsterin.github.io/guia-mas/)
+
+**English version:** [https://degsterin.github.io/guia-mas/?lang=en](https://degsterin.github.io/guia-mas/?lang=en)
 
 ![Portuguese version of Guia Mas](docs/images/site-portugues.png)
 
@@ -62,16 +69,16 @@ No installation, build step or development server is required.
    - Folder: `/root`
 6. Save the settings and wait for GitHub to publish the site.
 
-Your live website will be available at:
+This repository is available at:
 
 ```text
-https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/
+https://degsterin.github.io/guia-mas/
 ```
 
 The English version can be shared directly with:
 
 ```text
-https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/?lang=en
+https://degsterin.github.io/guia-mas/?lang=en
 ```
 
 ## Editing Business Data
@@ -171,4 +178,8 @@ Guia Mas works with:
 - Google Maps opens through an external link rather than an embedded map.
 - WhatsApp opens in a new tab with a ready-to-send starter message.
 - Search results update instantly while the user types.
+
+## License
+
+This project is released under the [MIT License](LICENSE).
 
