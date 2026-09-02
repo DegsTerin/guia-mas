@@ -2,7 +2,7 @@
 
 Guia Mas is a simple, static and bilingual local business directory for helping people find nearby services and shops quickly. It is built with plain HTML, CSS and JavaScript, with no backend and no heavy framework, so it is fast to load and easy to publish on GitHub Pages.
 
-![Portuguese version of Guia Mas](docs/images/site-portugues.png)
+![English version of Guia Mas](docs/images/site-ingles.png)
 
 ## Features
 
@@ -14,10 +14,6 @@ Guia Mas is a simple, static and bilingual local business directory for helping 
 - `EN/PT` language switcher for English and Portuguese.
 - Direct English link support with `?lang=en`.
 - Static file structure compatible with GitHub Pages.
-
-## English Preview
-
-![English version of Guia Mas](docs/images/site-ingles.png)
 
 ## Project Structure
 
